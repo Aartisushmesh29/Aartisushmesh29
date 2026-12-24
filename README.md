@@ -1,4 +1,4 @@
-# Hi, I'm Aarti
+# Hi, I'm Aarti👋
 <p align="center">
   <img src="https://c.tenor.com/AlUkiGkR2j8AAAAC/tenor.gif" alt="Animated Project Introduction"/>
 </p>
