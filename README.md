@@ -4,7 +4,7 @@
 </p>
 <h3 align="center">AI/LLM Engineer | From intelligent agents to production-grade AI systems.</h3>
 
-## About Me
+## About Me🌸
 
 - Previously worked as a **Software Engineer** at **RavenCast Labs** (Remote, Jun 2025 – Sep 2026)
 - Previously worked as a **Full Stack Web Development Intern** at **Media Urbana** (Remote, Sep 2024 – Oct 2024)
@@ -19,7 +19,7 @@
 
 ---
 
-## Experience
+## Experience💼
 
 **RavenCast Labs | Software Engineer** — Remote (Jun 2025 – Sep 2026)
 
@@ -36,7 +36,7 @@
 
 ---
 
-## Tech Stack
+## Tech Stack⚙️
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -68,7 +68,7 @@
 
 ---
 
-## Socials
+## Socials📲
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarti-sushmesh)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aartisushmesh@gmail.com)
